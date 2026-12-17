@@ -6,6 +6,6 @@ int main() {
     double c = 4.0, output;
 
     output = a - b/c;
-    cout << "Output: " << output ;
+    cout << "output: " << output ;
     return 0;
 }
